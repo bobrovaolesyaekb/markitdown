@@ -30,6 +30,9 @@ dependencies = [
   "magika~=0.6.1",
   "charset-normalizer",
   "defusedxml",
+  "PySide6-Essentials>=6.8.0",
+  "pdfminer.six>=20251230",
+  "pdfplumber>=0.11.9",
 ]
 
 [project.optional-dependencies]
@@ -72,6 +75,7 @@ path = "src/markitdown/__about__.py"
 
 [project.scripts]
 markitdown = "markitdown.__main__:main"
+markitdown-gui = "markitdown.gui:main"
 
 [tool.hatch.envs.default]
 features = ["all"]
